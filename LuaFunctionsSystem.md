@@ -1,0 +1,1 @@
+- `LuaFunctionsSystem:` Registra las funciones de Lua para usarlos en la consola del juego.

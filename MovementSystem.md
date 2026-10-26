@@ -1,0 +1,3 @@
+- `MovementSystem:` Actualiza el movimiento de las entidades:
+    - Movimiento por `Transform` para las entidades que tienen `MovementComponent`.
+    - Movimiento por `RigidBody` para las entidades que tienen `MovementRBComponent`.

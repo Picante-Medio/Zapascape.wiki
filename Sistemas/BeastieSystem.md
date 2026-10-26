@@ -1,0 +1,4 @@
+- `BeastieSystem:` Gestiona el comportamiento del enemigo:
+    -  Merodea por el laberinto cuando no detecta al jugador.
+    - Persigue al jugador cuando este entra en su radio de detección.
+    - Mientras persigue, si se detiene el jugador, Beastie también se detiene.

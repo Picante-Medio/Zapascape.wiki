@@ -1,1 +1,3 @@
-Welcome to the Zapascape wiki!
+Documentación del juego Zapascape
+
+
